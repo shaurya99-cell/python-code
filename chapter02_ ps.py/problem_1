@@ -1,0 +1,28 @@
+#writa a program to add teo number ?
+
+a = 5
+b = 2
+print(a+b)
+
+# 2nd type 
+
+a = 234
+b = 12
+c = a + b
+
+print(c)
+
+# 3rd type
+a = 25
+b = 34
+print(a-b)
+
+# 4th type
+a = 34
+b = 2
+ 
+
+# 5th type
+a = 3
+b = 5
+print(a * b)
